@@ -56,15 +56,13 @@ Then open `http://localhost:8080`. Pages use root-relative paths
 
 ## Deploying
 
+Push to `main`. A cron job on the VM pulls the clone every minute, so
+your change goes live within a minute.
+
 The site runs on the same VM as the Cielito promo server
 (`observatory-promo`), behind the same Caddy. Caddy serves this repo's
 files straight from a clone at `/srv/codadlabs-site`. There is no
 service to run and no build to do.
-
-Push to `main`. A cron job on the VM pulls the clone every minute, so
-your change goes live within a minute. Caddy reads files from disk on
-each request, so it needs no reload. Anyone with write access to this
-repo can deploy without Google Cloud access.
 
 The cron job runs in `christoph_rico`'s crontab, since that user owns
 the clone:
