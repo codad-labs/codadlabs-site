@@ -61,29 +61,28 @@ The site runs on the same VM as the Cielito promo server
 files straight from a clone at `/srv/codadlabs-site`. There is no
 service to run and no build to do.
 
-Push from your laptop, then pull on the VM. Caddy reads files from
-disk on each request, so it needs no reload.
+Push to `main`. A cron job on the VM pulls the clone every minute, so
+your change goes live within a minute. Caddy reads files from disk on
+each request, so it needs no reload. Anyone with write access to this
+repo can deploy without Google Cloud access.
 
-```bash
-git push
-gcloud compute ssh christoph_rico@observatory-promo --zone=us-west1-a \
-  --configuration=observatory \
-  --ssh-key-file ~/.ssh/observatory_gce \
-  --command='git -C /srv/codadlabs-site pull --ff-only'
+The cron job runs in `christoph_rico`'s crontab, since that user owns
+the clone:
+
+```
+* * * * * git -C /srv/codadlabs-site pull --ff-only -q 2>&1 | logger -t codad-pull
 ```
 
-Or from the VM itself:
+`-q` silences successful pulls, so the log stays empty unless a pull
+fails. Check it on the VM:
 
 ```bash
-update_codad
+journalctl -t codad-pull --no-pager -n 20
 ```
-
-The user, configuration, and key match `inv sync-db` in
-`the-observatory`. Without `christoph_rico@`, gcloud logs in as your
-laptop username, which does not own the clone, and git refuses to pull.
 
 `--ff-only` refuses to pull if the VM's clone has diverged, which
-should never happen since you never edit files on the VM.
+should never happen since you never edit files on the VM. To deploy
+without waiting for cron, run `update_codad` on the VM.
 
 Reload Caddy only after editing the Caddyfile itself. The Caddyfile is
 tracked in `the-observatory` at `deploy/gcp/Caddyfile`, because one file
