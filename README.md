@@ -47,6 +47,8 @@ grep -rn -e PLACEHOLDER -e TODO --include='*.html' .
 
 ## Local preview
 
+Run this in the terminal (press  `Control + Shift + ~` to open the terminal on VSCode)
+
 ```bash
 python3 -m http.server 8080
 ```
@@ -56,9 +58,10 @@ Then open `http://localhost:8080`. Pages use root-relative paths
 
 ## Deploying
 
-Push to `main`. A cron job on the VM pulls the clone every minute, so
+Commit and Push your changes to `main`. A cron job on the VM pulls the clone every minute, so
 your change goes live within a minute.
 
+**Details**
 The site runs on the same VM as the Cielito promo server
 (`observatory-promo`), behind the same Caddy. Caddy serves this repo's
 files straight from a clone at `/srv/codadlabs-site`. There is no
