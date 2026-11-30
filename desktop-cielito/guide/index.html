@@ -61,31 +61,40 @@
 
   <h2 id="setup">Setup</h2>
   <p>
-    You need a phone/laptop and a home Wi-Fi network. The device will retrieve constellations from the internet, so it must be able to join your network. The panel does not work on mobile data or public Wi-Fi.
+    The device will retrieve constellations from the internet, so it must be
+    able to join your WiFi network. Use a phone or laptop to set it up.
+    <br />
+    The network must be 2.4 GHz, not 5 GHz. 
+    The panel does not support enterprise networks or captive portals.
+    It cannot join networks that require a web login.
+    <br />
   </p>
   <ol>
     <li>
       Plug the panel into power with the USB-C cable in the box. Use a
-      charger rated at 5V and 3A or more. The cable is for power only.
+      charger rated at 5V and 3A or more.
     </li>
     <li>
       On your phone or laptop, open Wi-Fi settings and join the network named
-      <strong>Cielito Lindo Setup</strong>. The password is
+      <strong>Cielito Lindo Setup</strong>. 
+      <br />The password is
       <button type="button" class="copy" title="Copy password" onclick="copyPass(this)">cielitito</button>
-      (tap to copy). You can also scan the QR code below to join the network.
+      (tap to copy).
+      <br /> You can also scan the QR code below to join the network:
       <br />
 
     <img src="/images/desktop-cielito-setup-qr.webp" width="300" height="300" alt="QR code to join the Cielito Lindo Setup network" />
     </li>
     <li>
-      A setup page should open on its own. If it does not, check to see if your phone has a notification about joining the network. Tap it to open the page.
+      A setup page should open on its own. If it does not, check to see if your
+      phone has a notification about joining the network. Tap it to open the page.
     </li>
     <li>
       Choose your home network, type its password, and save. The panel
       will join your network and the setup network will disappear.
     </li>
     <li>
-      Make sure your phone is back on your home Wi-Fi, then scan the code
+      Make sure your phone has reconnected to your home Wi-Fi, then scan the QR code
       on the side of the panel or open <a href="http://cielito-lindo.local/">http://cielito-lindo.local/</a> to
       see the companion page.
     </li>
@@ -137,9 +146,8 @@
   <ul>
     <li>
       <strong>Family-friendly sky</strong> is on by default. It shows only
-      constellations marked family-friendly. While it
-      is on, you cannot hold a constellation that has not been marked
-      family-friendly. Turn it off to see every constellation.
+      constellations marked family-friendly (yes, we review every submission).
+      Turn it off to see all constellations.
     </li>
     <li>
       <strong>Screen dark</strong> fades the panel to black. The
@@ -161,8 +169,8 @@
   <p>
     Confirm that your phone is on the same Wi-Fi network as the panel and
     not on mobile data. Turn off any VPN. Try
-    <a href="http://cielito-lindo.local/">http://cielito-lindo.local/</a> again, or scan the code on the
-    stand.
+    <a href="http://cielito-lindo.local/">http://cielito-lindo.local/</a> again, 
+    or scan the QR code on the frame.
   </p>
 
   <h3>The panel is dark</h3>
@@ -193,6 +201,7 @@
     Check that the network is a 2.4 GHz network and that you typed the
     password correctly. Rejoin <strong>Cielito Lindo Setup</strong> and
     enter your details again.
+    <br /> You may need to enable multicast on your router. Some routers have a setting called "AP Isolation" or "Client Isolation" that prevents devices from talking to each other. If your router has this setting, turn it off. 
   </p>
 
   <h2 id="help">Contact</h2>
