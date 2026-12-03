@@ -1,7 +1,19 @@
 /*
- * Shared styles for codadLabs.art.
- * Structural only. Visual identity comes in a later pass.
+ * Shared styles for codadlabs.art: the Playa zine look.
+ * Edit the colors in :root once the logo colors are final.
  */
+
+@import url("https://fonts.googleapis.com/css2?family=Archivo+Black&family=Martian+Mono:wdth,wght@75..112.5,100..800&display=swap");
+
+:root {
+  --accent: #ff5a1f; /* underlines, headline bar, hovers, main button */
+  --ink: #1d1a16;    /* text, borders, hard shadows */
+  --sand: #f1e6d2;   /* page background */
+  --paper: #fffaf0;  /* button and dropdown fill */
+  --dust: #e3d3b5;   /* empty media and gallery slots */
+  --muted: #5a5046;  /* footer text */
+  --on-accent: #fff; /* text on the accent color */
+}
 
 * {
   box-sizing: border-box;
@@ -9,10 +21,10 @@
 
 body {
   margin: 0;
-  font-family: system-ui, sans-serif;
+  font-family: "Martian Mono", ui-monospace, monospace;
   line-height: 1.6;
-  color: #222;
-  background: #fafafa;
+  color: var(--ink);
+  background: var(--sand);
 }
 
 header,
@@ -23,12 +35,15 @@ footer {
   padding: 16px;
 }
 
+/* Header and nav */
+
 header {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
   gap: 16px;
+  border-bottom: 3px solid var(--ink);
 }
 
 .logo img {
@@ -46,9 +61,21 @@ nav ul {
   list-style: none;
 }
 
+nav a,
+nav summary {
+  font-weight: 700;
+  text-decoration: none;
+}
+
+nav a:hover,
+nav summary:hover {
+  color: var(--on-accent);
+  background: var(--accent);
+}
+
 nav a[aria-current="page"],
 nav details.current summary {
-  font-weight: 600;
+  text-decoration: underline;
 }
 
 nav details {
@@ -77,9 +104,53 @@ nav details ul {
   gap: 8px;
   padding: 12px 16px;
   white-space: nowrap;
-  background: #fafafa;
-  border: 1px solid #ddd;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
 }
+
+/* Text */
+
+h1,
+h2 {
+  font-family: "Archivo Black", Impact, sans-serif;
+  font-weight: 400;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+h1 {
+  margin: 28px 0 12px;
+  font-size: clamp(40px, 8vw, 64px);
+}
+
+h1::after {
+  content: "";
+  display: block;
+  width: 3.2em;
+  height: 10px;
+  margin-top: 10px;
+  background: var(--accent);
+}
+
+h2 {
+  margin-top: 40px;
+  font-size: 28px;
+}
+
+a {
+  color: var(--ink);
+  text-decoration-color: var(--accent);
+  text-decoration-thickness: 3px;
+  text-underline-offset: 3px;
+}
+
+.placeholder {
+  padding: 4px 8px;
+  background: #fff3c4;
+}
+
+/* Buttons */
 
 .actions {
   display: flex;
@@ -90,15 +161,25 @@ nav details ul {
 
 .actions a {
   padding: 10px 20px;
-  border: 1px solid currentColor;
-  border-radius: 999px;
+  font-weight: 700;
   text-decoration: none;
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  transition: transform 0.1s, box-shadow 0.1s;
 }
 
-.placeholder {
-  padding: 4px 8px;
-  background: #fff3c4;
+.actions a:first-child {
+  color: var(--on-accent);
+  background: var(--accent);
 }
+
+.actions a:hover {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0 var(--ink);
+}
+
+/* Media */
 
 img,
 video {
@@ -110,10 +191,11 @@ video {
 main img,
 main video {
   margin: 24px 0;
+  border: 3px solid var(--ink);
 }
 
 main video {
-  background: #ddd;
+  background: var(--dust);
 }
 
 .gallery {
@@ -123,17 +205,59 @@ main video {
 }
 
 .gallery figure {
-  margin: 0;
-  aspect-ratio: 4 / 3;
-  background: #ddd;
   display: flex;
   align-items: center;
   justify-content: center;
-  color: #666;
+  margin: 0;
+  aspect-ratio: 4 / 3;
+  font-weight: 700;
+  color: var(--muted);
+  background: var(--dust);
+  border: 3px solid var(--ink);
 }
 
 footer {
   margin-top: 48px;
   font-size: 14px;
-  color: #666;
+  color: var(--muted);
+  border-top: 3px solid var(--ink);
+}
+
+/* Narrow screens: the nav becomes a full-width grid of buttons. */
+
+@media (max-width: 720px) {
+  nav {
+    flex-basis: 100%;
+  }
+
+  nav > ul {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+  }
+
+  nav > ul > li > a,
+  nav > ul > li > details > summary {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 8px 4px;
+    font-size: 14px;
+    font-stretch: 75%;
+    text-align: center;
+    background: var(--paper);
+    border: 3px solid var(--ink);
+    box-shadow: 3px 3px 0 var(--ink);
+  }
+
+  nav details ul {
+    min-width: 100%;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .actions a {
+    transition: none;
+  }
 }
