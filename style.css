@@ -261,3 +261,42 @@ footer {
     transition: none;
   }
 }
+
+/* This is for the gallery dimension on the Max Loads page*/
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.gallery figure {
+  margin: 0;
+  padding: 0;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  border: 6px solid #1b1a17;
+  background: #e0d4b8;
+  box-sizing: border-box;
+}
+
+.gallery img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* show the whole logo without cropping */
+.gallery figure:nth-child(2) img {
+  object-fit: contain;
+  padding: 16px;
+  box-sizing: border-box;
+}
+
+.gallery figure:nth-child(3) img {
+  object-position: center 30%;  /* lower % shows more of the top */
+}
