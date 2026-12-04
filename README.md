@@ -2,7 +2,8 @@
 
 The CoDad Labs umbrella site, served at `https://codadlabs.art`.
 
-Plain HTML and one stylesheet. No build step, no JavaScript.
+Plain HTML, one stylesheet, and two small scripts for the shared header
+and footer. No build step.
 
 ## Layout
 
@@ -16,6 +17,8 @@ Plain HTML and one stylesheet. No build step, no JavaScript.
 | `desktop-cielito/guide/` | User guide for the Desktop Cielito, linked from the device's companion page and from the `/g` short link |
 | `events/` | Events, edited by hand |
 | `style.css` | Shared styles |
+| `header.js` | Shared header and nav |
+| `footer.js` | Shared footer |
 | `images/` | Logo and photos |
 
 Each page lives in its own folder as `index.html`, so URLs read
@@ -31,9 +34,9 @@ muted looping MP4 instead of a GIF. Give every `<img>` and `<video>` its
 
 ## Editing
 
-**The nav repeats on every page.** A change to the nav means editing
-every `index.html`. With six pages this costs less than adding a build
-step or JavaScript includes.
+**Header and footer.** Edit `header.js` or `footer.js`; every page
+loads them with a plain `<script>` tag. `header.js` marks the current
+page's link with `aria-current`, so pages need no per-page nav markup.
 
 **Placeholders.** Search for `PLACEHOLDER` (copy to rewrite) and `TODO`
 (links and images to fill in):
