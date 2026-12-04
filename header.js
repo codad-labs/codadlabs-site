@@ -5,7 +5,7 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
   <a class="logo" href="/"><img src="/images/logo.png" alt="CoDad Labs" /></a>
   <nav>
     <ul>
-      <li><a href="/about/">About</a></li>
+      <li><a href="/">Home</a></li>
       <li>
         <details>
           <summary>Portfolio</summary>
