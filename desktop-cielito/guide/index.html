@@ -7,20 +7,6 @@
 <meta name="description" content="Set up and use your Desktop Cielito: Wi-Fi setup, the companion page, and troubleshooting." />
 <link rel="icon" href="/images/logo.png" />
 <link rel="stylesheet" href="/style.css" />
-<style>
-  .copy {
-    font: inherit;
-    font-weight: bold;
-    padding: 2px 10px;
-    border: 1px solid #999;
-    border-radius: 4px;
-    background: #f4f4f4;
-    cursor: pointer;
-  }
-  .copy:hover { background: #e8e8e8; }
-  .copy::after { content: " \29C9"; font-weight: normal; }
-  .copy.copied::after { content: " \2713"; }
-</style>
 </head>
 <body>
 <script src="/header.js"></script>
@@ -52,14 +38,12 @@
   <ol>
     <li>
       Plug the panel into power with the USB-C cable in the box. Use a
-      charger rated at 5V and 3A or more.
+      charger rated at 5V and 3A or more. When a small orange dot pulses in
+      the top-right corner of the screen, the panel is ready to set up.
     </li>
     <li>
       On your phone or laptop, open Wi-Fi settings and join the network named
-      <strong>Cielito Lindo Setup</strong>. 
-      <br />The password is
-      <button type="button" class="copy" title="Copy password" onclick="copyPass(this)">cielitito</button>
-      (tap to copy).
+      <strong>Cielito Lindo Setup</strong>. It has no password.
       <br /> You can also scan the QR code below to join the network:
       <br />
 
@@ -68,10 +52,12 @@
     <li>
       A setup page should open on its own. If it does not, check to see if your
       phone has a notification about joining the network. Tap it to open the page.
+      You can also visit <a href="http://192.168.4.1">http://192.168.4.1</a> to open the setup page.
     </li>
     <li>
       Choose your home network, type its password, and save. The panel
-      will join your network and the setup network will disappear.
+      will join your network and the setup network will disappear. The
+      orange dot turns green for a few seconds to indicate setup is done.
     </li>
     <li>
       Make sure your phone has reconnected to your home Wi-Fi, then scan the QR code
@@ -83,8 +69,17 @@
   <h3>Changing your Wi-Fi later</h3>
   <p>
     If you change routers or passwords, the panel cannot join your old
-    network. It will start <strong>Cielito Lindo Setup</strong> again. Repeat
-    steps 2 to 4 with your new details.
+    network. It will start <strong>Cielito Lindo Setup</strong> again, and
+    the orange dot comes back. Repeat steps 2 to 4 with your new details.
+  </p>
+
+  <h3>Using the panel away from Wi-Fi</h3>
+  <p>
+    You can take the panel somewhere without your Wi-Fi to show it off. It
+    keeps showing the constellations it already has, and the orange dot
+    pulses to show it has no network. The dot will turn off after 10 minutes,
+    but <strong>Cielito Lindo Setup</strong> will still be available. Back home,
+    the panel will rejoin your Wi-Fi when you plug it in.
   </p>
 
   <h2 id="companion">The Companion Page</h2>
@@ -179,9 +174,20 @@
   <h3>The panel cannot join my Wi-Fi</h3>
   <p>
     Check that the network is a 2.4 GHz network and that you typed the
-    password correctly. Rejoin <strong>Cielito Lindo Setup</strong> and
-    enter your details again.
-    <br /> You may need to enable multicast on your router. Some routers have a setting called "AP Isolation" or "Client Isolation" that prevents devices from talking to each other. If your router has this setting, turn it off. 
+    password correctly. If the orange dot keeps pulsing and
+    <strong>Cielito Lindo Setup</strong> comes back, the panel could not
+    join. Rejoin <strong>Cielito Lindo Setup</strong> and enter your
+    details again.
+    <br> 
+    <br>
+    You may need to enable multicast on your router. Some routers have a 
+    setting called "AP Isolation" or "Client Isolation" that prevents devices 
+    from talking to each other. If your router has this setting, turn it off. 
+    <br>
+    <br>
+    If you are using your iPhone's hotspot to setup your panel, make sure you 
+    are using the 2.4 GHz network, which you can enable by going to 
+    Settings > Personal Hotspot > toggle Maximize Compatibility on.
   </p>
 
   <h2 id="help">Contact</h2>
@@ -192,19 +198,6 @@
 
 <script src="/footer.js"></script>
 
-
-<script>
-function copyPass(btn) {
-  navigator.clipboard.writeText("cielitito").then(() => {
-    btn.innerText = "Copied!";
-    btn.classList.add("copied");
-    setTimeout(() => {
-      btn.innerText = "cielitito";
-      btn.classList.remove("copied");
-    }, 2000);
-  });
-}
-</script>
 </body>
 </html>
 
