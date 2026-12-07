@@ -6,44 +6,120 @@
 <title>Merch | CoDad Labs</title>
 <link rel="icon" href="/images/logo.png" />
 <link rel="stylesheet" href="/style.css" />
+<style>
+  .product-media {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+    margin: 24px 0;
+  }
+  .product-media img,
+  .product-media video {
+    width: 100%;
+    margin: 0;
+  }
+  .product-media figure {
+    grid-row: span 2;
+    margin: 0;
+  }
+  .product-media figcaption {
+    margin-top: 6px;
+    font-size: 13px;
+    color: var(--muted);
+  }
+  .price {
+    font-family: "Archivo Black", Impact, sans-serif;
+    font-size: 24px;
+    margin: 0;
+  }
+  .note {
+    font-size: 14px;
+    color: var(--muted);
+  }
+  @media (max-width: 560px) {
+    .product-media {
+      grid-template-columns: 1fr;
+    }
+    .product-media figure {
+      grid-row: auto;
+    }
+  }
+</style>
 </head>
 <body>
 <script src="/header.js"></script>
 
 <main>
   <h1>Merch</h1>
-  <p>Coming soon.</p>
+
+  <h2>Desktop Cielito</h2>
+  <p class="price">$111</p>
+
+  <div class="product-media">
+    <img
+      src="/images/desktop-cielito.webp"
+      width="1400"
+      height="1157"
+      alt="Desktop Cielito, a small square LED panel, lit with scattered stars and a constellation"
+    />
+    <figure>
+      <img
+        src="/images/desktop-cielito-companion.webp"
+        width="1080"
+        height="1470"
+        alt="The companion page on a phone, showing the constellation Burning sun and its story"
+      />
+      <figcaption>The companion page on your phone.</figcaption>
+    </figure>
+    <video
+      src="/images/desktop-cielito.mp4"
+      width="400"
+      height="226"
+      autoplay
+      muted
+      loop
+      playsinline
+      aria-label="Desktop Cielito showing constellations and shooting stars"
+    ></video>
+  </div>
+
+  <p>
+    Got FOMO? We'll bring the art to you! Desktop Cielito is a small LED panel 
+    that brings the Cielito Lindo sky to your home. It slowly shimmers through
+    every constellation we've ever collected (see them all on the 
+    <a href="https://cielito.codadlabs.art/map">sky map</a>). Shooting stars 
+    appear randomly, and you might even catch a meteor shower!
+  </p>
+  <p>
+    You can submit your own constellation to the sky, and it will reach the panel in about 20 minutes.
+  <p>
+    The panel also features a companion webpage you can open on your phone to see the name, story, and
+    author of the constellation on screen.
+  </p>
+  <ul>
+    <li>5" square, 2" deep</li>
+    <li>Powered by USB-C. Cable included, charger not included.</li>
+    <li>Needs a 2.4 GHz home Wi-Fi network</li>
+    <li>Ships within the US</li>
+  </ul>
+
+  <div class="actions">
+    <a href="https://buy.stripe.com/00w6oJeFBg0EcZq6pQcbC00">Buy for $111</a>
+    <a href="/desktop-cielito/guide/">Setup guide</a>
+  </div>
 
   <h2>Constellation cards</h2>
   <p>
-    A 4 by 6 card printed with any constellation from the sky, foil stars and all.
+    A 5 x 7 card printed with your choice of constellation from the sky, laminated in gold foil.
     Choose a constellation you made, or one that has special meaning to you.
-    <a href="https://cielito.codadlabs.art/map">Find your favorite</a> in the sky.
+    <a href="https://cielito.codadlabs.art/map">Find your favorite</a>, 
+    click on it, and place an order using the button in the map.
   </p>
 
-  <h2>Desktop Cielito</h2>
   <p>
-    A small LED panel that shows submitted constellations from the sky, with 
-    shooting stars and meteor showers.
-    <br>
-    For setup instructions, see the <a href="https://codadlabs.art/desktop-cielito/guide/">Desktop Cielito User Guide</a>.
-  </p>
-
-  <video
-    src="/images/desktop-cielito.mp4"
-    width="400"
-    height="226"
-    autoplay
-    muted
-    loop
-    playsinline
-    aria-label="Desktop Cielito showing constellations and shooting stars"
-  ></video>
-
-  <p>
-    Until the shop opens, you can
-    <a href="https://givebutter.com/cielitolindo">donate</a> or follow
-    <a href="https://instagram.com/codadlabs">our Instagram</a> for the launch.
+    Follow <a href="https://instagram.com/codadlabs">our Instagram</a> for the
+    launch, or <a href="https://givebutter.com/cielitolindo">donate</a> to
+    support the project.
   </p>
 </main>
 
