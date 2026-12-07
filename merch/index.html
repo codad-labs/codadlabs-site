@@ -32,6 +32,15 @@
     font-size: 24px;
     margin: 0;
   }
+  .product + .product {
+    margin-top: 56px;
+    border-top: 1px dashed var(--ink);
+  }
+  .card-image {
+    width: 100%;
+    max-width: 320px;
+    margin: 24px 0;
+  }
   .note {
     font-size: 14px;
     color: var(--muted);
@@ -52,6 +61,7 @@
 <main>
   <h1>Merch</h1>
 
+  <section class="product">
   <h2>Desktop Cielito</h2>
   <p class="price">$111</p>
 
@@ -92,6 +102,7 @@
   </p>
   <p>
     You can submit your own constellation to the sky, and it will reach the panel in about 20 minutes.
+  </p>
   <p>
     The panel also features a companion webpage you can open on your phone to see the name, story, and
     author of the constellation on screen.
@@ -107,20 +118,35 @@
     <a href="https://buy.stripe.com/00w6oJeFBg0EcZq6pQcbC00">Donation of $111</a>
     <a href="/desktop-cielito/guide/">Setup guide</a>
   </div>
+  </section>
 
+  <section class="product">
   <h2>Constellation cards</h2>
+  <p class="price">$22</p>
+
+  <img
+    class="card-image"
+    src="/images/constellation-card-example.webp"
+    width="1920"
+    height="2688"
+    alt="A navy constellation card with a gold foil giraffe constellation inside a circle, titled Giraffacus"
+  />
+
   <p>
     A 5 x 7 card printed with your choice of constellation from the sky, laminated in gold foil.
     Choose a constellation you made, or one that has special meaning to you.
-    <a href="https://cielito.codadlabs.art/map">Find your favorite</a>, 
-    click on it, and place an order using the button in the map.
+    Find your favorite on the sky map, click on it, and place an order using the button in the map.
   </p>
+  <ul>
+    <li>5" x 7", 300gsm paper</li>
+    <li>Gold foil laminate</li>
+    <li>Ships within the US</li>
+  </ul>
 
-  <p>
-    Follow <a href="https://instagram.com/codadlabs">our Instagram</a> for the
-    launch, or <a href="https://givebutter.com/cielitolindo">donate</a> to
-    support the project.
-  </p>
+  <div class="actions">
+    <a href="https://cielito.codadlabs.art/map">Find yours on the sky map</a>
+  </div>
+  </section>
 </main>
 
 <script src="/footer.js"></script>
