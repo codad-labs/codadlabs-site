@@ -59,6 +59,10 @@ python3 -m http.server 8080
 Then open `http://localhost:8080`. Pages use root-relative paths
 (`/style.css`), so open them through the server, not as `file://` URLs.
 
+## Formatting
+Run `npx prettier --write .` to format all HTML, CSS, and JS files.
+```
+
 ## Deploying
 
 Commit and Push your changes to `main`. A cron job on the VM pulls the clone every minute, so
