@@ -7,11 +7,11 @@
 
 :root {
   --accent: #ff5a1f; /* underlines, headline bar, hovers, main button */
-  --ink: #1d1a16;    /* text, borders, hard shadows */
-  --sand: #f1e6d2;   /* page background */
-  --paper: #fffaf0;  /* button and dropdown fill */
-  --dust: #e3d3b5;   /* empty media and gallery slots */
-  --muted: #5a5046;  /* footer text */
+  --ink: #1d1a16; /* text, borders, hard shadows */
+  --sand: #f1e6d2; /* page background */
+  --paper: #fffaf0; /* button and dropdown fill */
+  --dust: #e3d3b5; /* empty media and gallery slots */
+  --muted: #5a5046; /* footer text */
   --on-accent: #fff; /* text on the accent color */
 }
 
@@ -166,7 +166,9 @@ a {
   background: var(--paper);
   border: 3px solid var(--ink);
   box-shadow: 4px 4px 0 var(--ink);
-  transition: transform 0.1s, box-shadow 0.1s;
+  transition:
+    transform 0.1s,
+    box-shadow 0.1s;
 }
 
 .actions a:first-child {
@@ -298,5 +300,5 @@ footer {
 }
 
 .gallery figure:nth-child(3) img {
-  object-position: center 30%;  /* lower % shows more of the top */
+  object-position: center 30%; /* lower % shows more of the top */
 }

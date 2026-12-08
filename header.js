@@ -1,6 +1,8 @@
 // Shared site header. Each page loads this with a plain script tag where the
 // header belongs, so the header renders before the rest of the page.
-document.currentScript.insertAdjacentHTML("beforebegin", `
+document.currentScript.insertAdjacentHTML(
+  "beforebegin",
+  `
 <header>
   <a class="logo" href="/"><img src="/images/logo.png" alt="CoDad Labs" /></a>
   <nav>
@@ -22,7 +24,8 @@ document.currentScript.insertAdjacentHTML("beforebegin", `
     </ul>
   </nav>
 </header>
-`);
+`,
+);
 
 for (const link of document.querySelectorAll("header nav a")) {
   if (link.getAttribute("href") === location.pathname) {

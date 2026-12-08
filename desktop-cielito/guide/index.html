@@ -1,203 +1,217 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-<meta charset="UTF-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Desktop Cielito Guide | CoDad Labs</title>
-<meta name="description" content="Set up and use your Desktop Cielito: Wi-Fi setup, the companion page, and troubleshooting." />
-<link rel="icon" href="/images/logo.png" />
-<link rel="stylesheet" href="/style.css" />
-</head>
-<body>
-<script src="/header.js"></script>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Desktop Cielito Guide | CoDad Labs</title>
+    <meta
+      name="description"
+      content="Set up and use your Desktop Cielito: Wi-Fi setup, the companion page, and troubleshooting."
+    />
+    <link rel="icon" href="/images/logo.png" />
+    <link rel="stylesheet" href="/style.css" />
+  </head>
+  <body>
+    <script src="/header.js"></script>
 
-<main>
-  <h1>Desktop Cielito guide</h1>
-  <p>
-    Desktop Cielito is a small LED panel that shows all the submitted constellations. This guide covers setup and everyday use.
-  </p>
+    <main>
+      <h1>Desktop Cielito guide</h1>
+      <p>
+        Desktop Cielito is a small LED panel that shows all the submitted
+        constellations. This guide covers setup and everyday use.
+      </p>
 
-  <ul>
-    <li><a href="#setup">Setup</a></li>
-    <li><a href="#companion">The companion page</a></li>
-    <li><a href="#settings">Device settings</a></li>
-    <li><a href="#troubleshooting">Troubleshooting</a></li>
-    <li><a href="#help">Contact</a></li>
-  </ul>
+      <ul>
+        <li><a href="#setup">Setup</a></li>
+        <li><a href="#companion">The companion page</a></li>
+        <li><a href="#settings">Device settings</a></li>
+        <li><a href="#troubleshooting">Troubleshooting</a></li>
+        <li><a href="#help">Contact</a></li>
+      </ul>
 
-  <h2 id="setup">Setup</h2>
-  <p>
-    The device will retrieve constellations from the internet, so it must be
-    able to join your WiFi network. Use a phone or laptop to set it up.
-    <br />
-    The network must be 2.4 GHz, not 5 GHz. 
-    The panel does not support enterprise networks or captive portals.
-    It cannot join networks that require a web login.
-    <br />
-  </p>
-  <ol>
-    <li>
-      Plug the panel into power with the USB-C cable in the box. Use a
-      charger rated at 5V and 3A or more. When a small orange dot pulses in
-      the top-right corner of the screen, the panel is ready to set up.
-    </li>
-    <li>
-      On your phone or laptop, open Wi-Fi settings and join the network named
-      <strong>Cielito Lindo Setup</strong>. It has no password.
-      <br /> You can also scan the QR code below to join the network:
-      <br />
+      <h2 id="setup">Setup</h2>
+      <p>
+        The device will retrieve constellations from the internet, so it must be
+        able to join your WiFi network. Use a phone or laptop to set it up.
+        <br />
+        The network must be 2.4 GHz, not 5 GHz. The panel does not support
+        enterprise networks or captive portals. It cannot join networks that
+        require a web login.
+        <br />
+      </p>
+      <ol>
+        <li>
+          Plug the panel into power with the USB-C cable in the box. Use a
+          charger rated at 5V and 3A or more. When a small orange dot pulses in
+          the top-right corner of the screen, the panel is ready to set up.
+        </li>
+        <li>
+          On your phone or laptop, open Wi-Fi settings and join the network
+          named
+          <strong>Cielito Lindo Setup</strong>. It has no password. <br />
+          You can also scan the QR code below to join the network:
+          <br />
 
-    <img src="/images/desktop-cielito-setup-qr.webp" width="300" height="300" alt="QR code to join the Cielito Lindo Setup network" />
-    </li>
-    <li>
-      A setup page should open on its own. If it does not, check to see if your
-      phone has a notification about joining the network. Tap it to open the page.
-      You can also visit <a href="http://192.168.4.1">http://192.168.4.1</a> to open the setup page.
-    </li>
-    <li>
-      Choose your home network, type its password, and save. The panel
-      will join your network and the setup network will disappear. The
-      orange dot turns green for a few seconds to indicate setup is done.
-    </li>
-    <li>
-      Make sure your phone has reconnected to your home Wi-Fi, then scan the QR code
-      on the side of the panel or open <a href="http://cielito-lindo.local/">http://cielito-lindo.local/</a> to
-      see the companion page.
-    </li>
-  </ol>
+          <img
+            src="/images/desktop-cielito-setup-qr.webp"
+            width="300"
+            height="300"
+            alt="QR code to join the Cielito Lindo Setup network"
+          />
+        </li>
+        <li>
+          A setup page should open on its own. If it does not, check to see if
+          your phone has a notification about joining the network. Tap it to
+          open the page. You can also visit
+          <a href="http://192.168.4.1">http://192.168.4.1</a> to open the setup
+          page.
+        </li>
+        <li>
+          Choose your home network, type its password, and save. The panel will
+          join your network and the setup network will disappear. The orange dot
+          turns green for a few seconds to indicate setup is done.
+        </li>
+        <li>
+          Make sure your phone has reconnected to your home Wi-Fi, then scan the
+          QR code on the side of the panel or open
+          <a href="http://cielito-lindo.local/">http://cielito-lindo.local/</a>
+          to see the companion page.
+        </li>
+      </ol>
 
-  <h3>Changing your Wi-Fi later</h3>
-  <p>
-    If you change routers or passwords, the panel cannot join your old
-    network. It will start <strong>Cielito Lindo Setup</strong> again, and
-    the orange dot comes back. Repeat steps 2 to 4 with your new details.
-  </p>
+      <h3>Changing your Wi-Fi later</h3>
+      <p>
+        If you change routers or passwords, the panel cannot join your old
+        network. It will start <strong>Cielito Lindo Setup</strong> again, and
+        the orange dot comes back. Repeat steps 2 to 4 with your new details.
+      </p>
 
-  <h3>Using the panel away from Wi-Fi</h3>
-  <p>
-    You can take the panel somewhere without your Wi-Fi to show it off. It
-    keeps showing the constellations it already has, and the orange dot
-    pulses to show it has no network. The dot will turn off after 10 minutes,
-    but <strong>Cielito Lindo Setup</strong> will still be available. Back home,
-    the panel will rejoin your Wi-Fi when you plug it in.
-  </p>
+      <h3>Using the panel away from Wi-Fi</h3>
+      <p>
+        You can take the panel somewhere without your Wi-Fi to show it off. It
+        keeps showing the constellations it already has, and the orange dot
+        pulses to show it has no network. The dot will turn off after 10
+        minutes, but <strong>Cielito Lindo Setup</strong> will still be
+        available. Back home, the panel will rejoin your Wi-Fi when you plug it
+        in.
+      </p>
 
-  <h2 id="companion">The Companion Page</h2>
-  <p>
-    The companion page shows you details of the current constellation on the panel,
-    with its name and story. It updates every few seconds. Your phone
-    must be connected to the same Wi-Fi network as the panel.
-  </p>
-  <ul>
-    <li>
-      <strong>Find on the Sky Map</strong> opens the full map of
-      constellations, zoomed to the one on your panel.
-    </li>
-    <li>
-      <strong>Add a constellation</strong> opens the page where you can draw
-      your own, name it, and tell its story. A new constellation takes
-      about 20 minutes to reach your panel.
-    </li>
-    <li>
-      <strong>Keep this one on the sky</strong> holds the constellation
-      you are looking at. The panel keeps it lit and pauses the rotation
-      until you turn the switch off.
-    </li>
-    <li>
-      <strong>Device settings</strong> opens the page where you can change
-      the panel's settings.
-    </li>
-  </ul>
-  <p>
-    Anyone on your Wi-Fi network can use the companion page and change
-    these settings.
-  </p>
+      <h2 id="companion">The Companion Page</h2>
+      <p>
+        The companion page shows you details of the current constellation on the
+        panel, with its name and story. It updates every few seconds. Your phone
+        must be connected to the same Wi-Fi network as the panel.
+      </p>
+      <ul>
+        <li>
+          <strong>Find on the Sky Map</strong> opens the full map of
+          constellations, zoomed to the one on your panel.
+        </li>
+        <li>
+          <strong>Add a constellation</strong> opens the page where you can draw
+          your own, name it, and tell its story. A new constellation takes about
+          20 minutes to reach your panel.
+        </li>
+        <li>
+          <strong>Keep this one on the sky</strong> holds the constellation you
+          are looking at. The panel keeps it lit and pauses the rotation until
+          you turn the switch off.
+        </li>
+        <li>
+          <strong>Device settings</strong> opens the page where you can change
+          the panel's settings.
+        </li>
+      </ul>
+      <p>
+        Anyone on your Wi-Fi network can use the companion page and change these
+        settings.
+      </p>
 
-  <h2 id="settings">Device settings</h2>
-  <p>
-    Open <strong>Device settings</strong> at the bottom of the companion
-    page.
-  </p>
-  <ul>
-    <li>
-      <strong>Family-friendly sky</strong> is on by default. It shows only
-      constellations marked family-friendly (yes, we review every submission).
-      Turn it off to see all constellations.
-    </li>
-    <li>
-      <strong>Screen dark</strong> fades the panel to black. The
-      rotation keeps running behind it, and the panel keeps updating.
-    </li>
-    <li>
-      <strong>Dark every night</strong> turns the panel off on a daily
-      schedule. Choose the time to turn off and the time to turn back on.
-      Times follow your phone's time zone. This feature works in the US
-      and Canada. If you turn the screen on or off by hand during a
-      scheduled window, your choice holds until the next scheduled change,
-      and then the schedule takes over again.
-    </li>
-  </ul>
+      <h2 id="settings">Device settings</h2>
+      <p>
+        Open <strong>Device settings</strong> at the bottom of the companion
+        page.
+      </p>
+      <ul>
+        <li>
+          <strong>Family-friendly sky</strong> is on by default. It shows only
+          constellations marked family-friendly (yes, we review every
+          submission). Turn it off to see all constellations.
+        </li>
+        <li>
+          <strong>Screen dark</strong> fades the panel to black. The rotation
+          keeps running behind it, and the panel keeps updating.
+        </li>
+        <li>
+          <strong>Dark every night</strong> turns the panel off on a daily
+          schedule. Choose the time to turn off and the time to turn back on.
+          Times follow your phone's time zone. This feature works in the US and
+          Canada. If you turn the screen on or off by hand during a scheduled
+          window, your choice holds until the next scheduled change, and then
+          the schedule takes over again.
+        </li>
+      </ul>
 
-  <h2 id="troubleshooting">Troubleshooting</h2>
+      <h2 id="troubleshooting">Troubleshooting</h2>
 
-  <h3>The companion page does not load</h3>
-  <p>
-    Confirm that your phone is on the same Wi-Fi network as the panel and
-    not on mobile data. Turn off any VPN. Try
-    <a href="http://cielito-lindo.local/">http://cielito-lindo.local/</a> again, 
-    or scan the QR code on the frame.
-  </p>
+      <h3>The companion page does not load</h3>
+      <p>
+        Confirm that your phone is on the same Wi-Fi network as the panel and
+        not on mobile data. Turn off any VPN. Try
+        <a href="http://cielito-lindo.local/">http://cielito-lindo.local/</a>
+        again, or scan the QR code on the frame.
+      </p>
 
-  <h3>The panel is dark</h3>
-  <p>
-    Check that the cable is firmly seated and the charger is plugged in.
-    Then open the companion page and check whether <strong>Screen
-    dark</strong> or <strong>Dark every night</strong> is on.
-  </p>
+      <h3>The panel is dark</h3>
+      <p>
+        Check that the cable is firmly seated and the charger is plugged in.
+        Then open the companion page and check whether
+        <strong>Screen dark</strong> or <strong>Dark every night</strong> is on.
+      </p>
 
-  <h3>My constellation has not appeared</h3>
-  <p>
-    Allow about 20 minutes after you submit it. The panel shows a rotating
-    selection of the sky, so a new constellation may take some time to
-    come around. With <strong>Family-friendly sky</strong> on, the panel
-    skips any constellation not marked family-friendly.
-  </p>
+      <h3>My constellation has not appeared</h3>
+      <p>
+        Allow about 20 minutes after you submit it. The panel shows a rotating
+        selection of the sky, so a new constellation may take some time to come
+        around. With <strong>Family-friendly sky</strong> on, the panel skips
+        any constellation not marked family-friendly.
+      </p>
 
-  <h3>The page says "Waiting for the next constellation"</h3>
-  <p>
-    The page has no constellation to show yet. This happens after the panel
-    restarts, and after you turn on <strong>Family-friendly sky</strong>
-    while a constellation that is not family-friendly was on screen. It
-    fills in when the next one appears.
-  </p>
+      <h3>The page says "Waiting for the next constellation"</h3>
+      <p>
+        The page has no constellation to show yet. This happens after the panel
+        restarts, and after you turn on <strong>Family-friendly sky</strong>
+        while a constellation that is not family-friendly was on screen. It
+        fills in when the next one appears.
+      </p>
 
-  <h3>The panel cannot join my Wi-Fi</h3>
-  <p>
-    Check that the network is a 2.4 GHz network and that you typed the
-    password correctly. If the orange dot keeps pulsing and
-    <strong>Cielito Lindo Setup</strong> comes back, the panel could not
-    join. Rejoin <strong>Cielito Lindo Setup</strong> and enter your
-    details again.
-    <br> 
-    <br>
-    You may need to enable multicast on your router. Some routers have a 
-    setting called "AP Isolation" or "Client Isolation" that prevents devices 
-    from talking to each other. If your router has this setting, turn it off. 
-    <br>
-    <br>
-    If you are using your iPhone's hotspot to setup your panel, make sure you 
-    are using the 2.4 GHz network, which you can enable by going to 
-    Settings > Personal Hotspot > toggle Maximize Compatibility on.
-  </p>
+      <h3>The panel cannot join my Wi-Fi</h3>
+      <p>
+        Check that the network is a 2.4 GHz network and that you typed the
+        password correctly. If the orange dot keeps pulsing and
+        <strong>Cielito Lindo Setup</strong> comes back, the panel could not
+        join. Rejoin <strong>Cielito Lindo Setup</strong> and enter your details
+        again.
+        <br />
+        <br />
+        You may need to enable multicast on your router. Some routers have a
+        setting called "AP Isolation" or "Client Isolation" that prevents
+        devices from talking to each other. If your router has this setting,
+        turn it off.
+        <br />
+        <br />
+        If you are using your iPhone's hotspot to setup your panel, make sure
+        you are using the 2.4 GHz network, which you can enable by going to
+        Settings > Personal Hotspot > toggle Maximize Compatibility on.
+      </p>
 
-  <h2 id="help">Contact</h2>
-  <p>
-    Questions or problems? Email <a href="mailto:christoph.rico@gmail.com">christoph.rico@gmail.com</a>.
-  </p>
-</main>
+      <h2 id="help">Contact</h2>
+      <p>
+        Questions or problems? Email
+        <a href="mailto:christoph.rico@gmail.com">christoph.rico@gmail.com</a>.
+      </p>
+    </main>
 
-<script src="/footer.js"></script>
-
-</body>
+    <script src="/footer.js"></script>
+  </body>
 </html>
-

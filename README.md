@@ -7,19 +7,19 @@ and footer. No build step.
 
 ## Layout
 
-| Path | Page |
-|---|---|
-| `index.html` | Home |
-| `about/` | About us |
-| `portfolio/cielito-lindo/` | Cielito Lindo, linking out to `cielito.codadlabs.art`, with a looping video of the 3D model |
-| `portfolio/max-loads/` | Max Loads |
-| `merch/` | Merch ("coming soon") |
-| `desktop-cielito/guide/` | User guide for the Desktop Cielito, linked from the device's companion page and from the `/g` short link |
-| `events/` | Events, edited by hand |
-| `style.css` | Shared styles |
-| `header.js` | Shared header and nav |
-| `footer.js` | Shared footer |
-| `images/` | Logo and photos |
+| Path                       | Page                                                                                                     |
+| -------------------------- | -------------------------------------------------------------------------------------------------------- |
+| `index.html`               | Home                                                                                                     |
+| `about/`                   | About us                                                                                                 |
+| `portfolio/cielito-lindo/` | Cielito Lindo, linking out to `cielito.codadlabs.art`, with a looping video of the 3D model              |
+| `portfolio/max-loads/`     | Max Loads                                                                                                |
+| `merch/`                   | Merch ("coming soon")                                                                                    |
+| `desktop-cielito/guide/`   | User guide for the Desktop Cielito, linked from the device's companion page and from the `/g` short link |
+| `events/`                  | Events, edited by hand                                                                                   |
+| `style.css`                | Shared styles                                                                                            |
+| `header.js`                | Shared header and nav                                                                                    |
+| `footer.js`                | Shared footer                                                                                            |
+| `images/`                  | Logo and photos                                                                                          |
 
 Each page lives in its own folder as `index.html`, so URLs read
 `/about/` instead of `/about.html`.
@@ -50,7 +50,7 @@ grep -rn -e PLACEHOLDER -e TODO --include='*.html' .
 
 ## Local preview
 
-Run this in the terminal (press  `Control + Shift + ~` to open the terminal on VSCode)
+Run this in the terminal (press `Control + Shift + ~` to open the terminal on VSCode)
 
 ```bash
 python3 -m http.server 8080
