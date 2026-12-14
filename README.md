@@ -60,7 +60,9 @@ Then open `http://localhost:8080`. Pages use root-relative paths
 (`/style.css`), so open them through the server, not as `file://` URLs.
 
 ## Formatting
+
 Run `npx prettier --write .` to format all HTML, CSS, and JS files.
+
 ```
 
 ## Deploying
@@ -78,15 +80,17 @@ The cron job runs in `christoph_rico`'s crontab, since that user owns
 the clone:
 
 ```
-* * * * * git -C /srv/codadlabs-site pull --ff-only -q 2>&1 | logger -t codad-pull
-```
+
+- - - - - git -C /srv/codadlabs-site pull --ff-only -q 2>&1 | logger -t codad-pull
+
+````
 
 `-q` silences successful pulls, so the log stays empty unless a pull
 fails. Check it on the VM:
 
 ```bash
 journalctl -t codad-pull --no-pager -n 20
-```
+````
 
 `--ff-only` refuses to pull if the VM's clone has diverged, which
 should never happen since you never edit files on the VM. To deploy
