@@ -70,6 +70,7 @@ Commit and Push your changes to `main`. A cron job on the VM pulls the clone eve
 your change goes live within a minute.
 
 **Details**
+
 The site runs on the same VM as the Cielito promo server
 (`observatory-promo`), behind the same Caddy. Caddy serves this repo's
 files straight from a clone at `/srv/codadlabs-site`. There is no
