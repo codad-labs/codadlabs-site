@@ -63,7 +63,6 @@ Then open `http://localhost:8080`. Pages use root-relative paths
 
 Run `npx prettier --write .` to format all HTML, CSS, and JS files.
 
-```
 
 ## Deploying
 
@@ -79,11 +78,9 @@ service to run and no build to do.
 The cron job runs in `christoph_rico`'s crontab, since that user owns
 the clone:
 
-```
-
+`
 - - - - - git -C /srv/codadlabs-site pull --ff-only -q 2>&1 | logger -t codad-pull
-
-````
+`
 
 `-q` silences successful pulls, so the log stays empty unless a pull
 fails. Check it on the VM:
